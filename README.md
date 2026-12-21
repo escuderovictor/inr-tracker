@@ -1,5 +1,6 @@
 # INR Tracker
 
+[![Descargar APK](https://img.shields.io/github/v/release/escuderovictor/inr-tracker?label=Descargar%20APK&logo=android&logoColor=white&color=E5484D)](https://github.com/escuderovictor/inr-tracker/releases/latest/download/INR-Tracker.apk)
 [![Android CI](https://github.com/escuderovictor/inr-tracker/actions/workflows/android.yml/badge.svg)](https://github.com/escuderovictor/inr-tracker/actions/workflows/android.yml)
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white)
@@ -47,7 +48,7 @@ analíticas. Más detalles en la [política de privacidad](PRIVACY.md).
 
 ## Instalación
 
-Descarga la APK de la última versión en [Releases](https://github.com/escuderovictor/inr-tracker/releases)
+**[Descarga la APK de la última versión](https://github.com/escuderovictor/inr-tracker/releases/latest/download/INR-Tracker.apk)** (o mira todas en [Releases](https://github.com/escuderovictor/inr-tracker/releases))
 e instálala en tu móvil (Android 8.0 o superior). Puede que tengas que permitir la instalación de apps de origen desconocido.
 
 ## Cómo funciona la clasificación de alimentos
