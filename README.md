@@ -1,3 +1,5 @@
+<img src="docs/logo.svg" width="110" align="right" alt="Logo de INR Tracker">
+
 # INR Tracker
 
 [![Descargar APK](https://img.shields.io/github/v/release/escuderovictor/inr-tracker?label=Descargar%20APK&logo=android&logoColor=white&color=E5484D)](https://github.com/escuderovictor/inr-tracker/releases/latest/download/INR-Tracker.apk)
