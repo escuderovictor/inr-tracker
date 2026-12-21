@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Logo de INR Tracker para usar dentro de la app (barra superior): la misma gota del icono
+  del lanzador, pero recortada a su tamaño, sin el margen que necesita el icono adaptativo.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+    <group
+        android:translateX="-26"
+        android:translateY="-25.5">
+        <!-- Gota -->
+        <path
+            android:fillColor="#E5484D"
+            android:pathData="M54,27 C49,35 36,48 36,62 A18,18 0 0,0 72,62 C72,48 59,35 54,27 Z" />
+        <!-- Línea de tendencia -->
+        <path
+            android:strokeColor="#FAF9F5"
+            android:strokeWidth="3.6"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M44,65 L50,59 L55,66 L64,54" />
+    </group>
+</vector>

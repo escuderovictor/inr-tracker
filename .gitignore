@@ -1,0 +1,22 @@
+# Compilación
+build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+app/release/
+apk/
+
+# Entorno local (ruta del SDK de cada PC)
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+captures/
+
+# Firma: la clave y sus contraseñas NUNCA se suben
+keystore.properties
+*.jks
+*.keystore

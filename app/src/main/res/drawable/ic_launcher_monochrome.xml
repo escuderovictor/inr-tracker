@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Versión monocroma para los iconos temáticos de Android 13+ (el sistema la colorea): la silueta de la gota -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,27 C49,35 36,48 36,62 A18,18 0 0,0 72,62 C72,48 59,35 54,27 Z" />
+</vector>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono pequeño de las notificaciones: la gota del logo en blanco (Android solo usa la silueta). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+    <group
+        android:translateX="-26"
+        android:translateY="-25.5">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M54,27 C49,35 36,48 36,62 A18,18 0 0,0 72,62 C72,48 59,35 54,27 Z" />
+    </group>
+</vector>
