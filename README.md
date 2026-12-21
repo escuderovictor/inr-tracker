@@ -1,13 +1,17 @@
-<img src="docs/logo.svg" width="110" align="right" alt="Logo de INR Tracker">
+<p align="center">
+  <img src="docs/logo.svg" width="120" alt="Logo de INR Tracker">
+</p>
 
-# INR Tracker
+<h1 align="center">INR Tracker</h1>
 
-[![Descargar APK](https://img.shields.io/github/v/release/escuderovictor/inr-tracker?label=Descargar%20APK&logo=android&logoColor=white&color=E5484D)](https://github.com/escuderovictor/inr-tracker/releases/latest/download/INR-Tracker.apk)
-[![Android CI](https://github.com/escuderovictor/inr-tracker/actions/workflows/android.yml/badge.svg)](https://github.com/escuderovictor/inr-tracker/actions/workflows/android.yml)
-![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<p align="center">
+  <a href="https://github.com/escuderovictor/inr-tracker/releases/latest/download/INR-Tracker.apk"><img alt="Descargar APK" src="https://img.shields.io/github/v/release/escuderovictor/inr-tracker?label=Descargar%20APK&logo=android&logoColor=white&color=E5484D"></a>
+  <a href="https://github.com/escuderovictor/inr-tracker/actions/workflows/android.yml"><img alt="Android CI" src="https://github.com/escuderovictor/inr-tracker/actions/workflows/android.yml/badge.svg"></a>
+  <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white">
+  <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
+</p>
 
 **Registro personal del INR y de las comidas que pueden influir en él**, pensado para personas en tratamiento
 con anticoagulantes antivitamina K. Sencilla, con letra grande y **100 % sin internet**.
