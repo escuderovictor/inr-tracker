@@ -18,11 +18,13 @@ con anticoagulantes antivitamina K. Sencilla, con letra grande y **100 % sin int
 
 _[English version below](#english)_
 
-<!-- Capturas: guarda las imágenes en docs/screenshots/ y descomenta esta tabla
-| INR | Comidas | Datos |
-|:---:|:---:|:---:|
-| <img src="docs/screenshots/inr.png" width="240"> | <img src="docs/screenshots/comidas.png" width="240"> | <img src="docs/screenshots/datos.png" width="240"> |
--->
+<p align="center">
+  <img src="docs/screenshots/bienvenida.png" width="200" alt="Pantalla de bienvenida">
+  <img src="docs/screenshots/inr.png" width="200" alt="Pestaña INR: próximo control, último INR y lista de mediciones">
+  <img src="docs/screenshots/comidas.png" width="200" alt="Pestaña Comidas: influencia de hoy y de los últimos 7 días">
+  <img src="docs/screenshots/datos.png" width="200" alt="Pestaña Datos: exportar e importar en CSV">
+</p>
+<p align="center"><sub>Capturas con datos de ejemplo.</sub></p>
 
 > [!WARNING]
 > **Aviso médico.** INR Tracker es una herramienta de registro orientativa. **No es un producto sanitario**, no

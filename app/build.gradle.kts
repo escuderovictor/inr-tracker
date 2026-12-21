@@ -61,6 +61,10 @@ android {
     }
 
     buildTypes {
+        debug {
+            // Se instala junto a la versión normal sin tocar sus datos
+            applicationIdSuffix = ".debug"
+        }
         release {
             isMinifyEnabled = true
             isShrinkResources = true
