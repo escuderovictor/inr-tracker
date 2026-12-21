@@ -19,7 +19,6 @@ con anticoagulantes antivitamina K. Sencilla, con letra grande y **100 % sin int
 _[English version below](#english)_
 
 <p align="center">
-  <img src="docs/screenshots/bienvenida.png" width="200" alt="Pantalla de bienvenida">
   <img src="docs/screenshots/inr.png" width="200" alt="Pestaña INR: próximo control, último INR y lista de mediciones">
   <img src="docs/screenshots/comidas.png" width="200" alt="Pestaña Comidas: influencia de hoy y de los últimos 7 días">
   <img src="docs/screenshots/datos.png" width="200" alt="Pestaña Datos: exportar e importar en CSV">
