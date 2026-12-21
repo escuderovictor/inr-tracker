@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/escuderovictor/inr-tracker/releases/latest/download/INR-Tracker.apk"><img alt="Descargar APK" src="https://img.shields.io/github/v/release/escuderovictor/inr-tracker?label=Descargar%20APK&logo=android&logoColor=white&color=E5484D"></a>
+  <a href="https://www.virustotal.com/gui/file/35dd6f2da44e4f9d1e89d50e775d41a80aebd27e9141ea56e91f41425eec2702"><img alt="VirusTotal: 0/66 (v1.0.0)" src="https://img.shields.io/badge/VirusTotal-0%2F66%20limpio-2EA44F?logo=virustotal&logoColor=white"></a>
   <a href="https://github.com/escuderovictor/inr-tracker/actions/workflows/android.yml"><img alt="Android CI" src="https://github.com/escuderovictor/inr-tracker/actions/workflows/android.yml/badge.svg"></a>
   <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white">
