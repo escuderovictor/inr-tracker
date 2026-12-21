@@ -10,7 +10,7 @@
   <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white">
   <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white">
-  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
+  <a href="LICENSE"><img alt="License: GPL v3" src="https://img.shields.io/badge/License-GPLv3-blue.svg"></a>
 </p>
 
 **Registro personal del INR y de las comidas que pueden influir en él**, pensado para personas en tratamiento
@@ -99,7 +99,15 @@ Para firmar la versión de publicación con tu propia clave, copia `keystore.pro
 
 ## Licencia
 
-[MIT](LICENSE)
+Copyright © 2026 Víctor Escudero Galán.
+
+INR Tracker es software libre: puedes redistribuirlo y modificarlo según los términos de la
+[GNU General Public License versión 3](LICENSE) (GPL-3.0-or-later) publicada por la Free Software Foundation.
+Cualquier versión modificada que se distribuya debe publicarse también con su código fuente y bajo la misma licencia.
+
+Se distribuye **sin ninguna garantía**. Consulta el archivo [LICENSE](LICENSE) para más detalles.
+
+Las versiones hasta la 1.0.0 se publicaron con licencia MIT.
 
 ---
 
@@ -120,3 +128,5 @@ Built with Kotlin, Jetpack Compose (Material 3), Room and MVVM.
 
 > **Medical disclaimer:** this app is a logging aid, not a medical device. It does not predict INR or
 > recommend doses. Always follow your doctor's advice.
+
+Licensed under the [GNU General Public License v3.0 or later](LICENSE). Releases up to 1.0.0 were published under the MIT License.

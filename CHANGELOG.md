@@ -4,6 +4,11 @@ Todos los cambios importantes de INR Tracker se anotan aquí.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y el proyecto usa
 [versionado semántico](https://semver.org/lang/es/).
 
+## [Sin publicar]
+
+### Cambiado
+- La licencia pasa de MIT a GNU GPL v3 (GPL-3.0-or-later). La versión 1.0.0 sigue disponible con licencia MIT.
+
 ## [1.0.0] - 2026-12-21
 
 Primera versión pública.
