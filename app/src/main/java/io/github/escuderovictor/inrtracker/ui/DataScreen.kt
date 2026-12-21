@@ -207,8 +207,8 @@ fun DataScreen(modifier: Modifier = Modifier, vm: DataViewModel = viewModel()) {
     if (showInfo) AboutDialog(onDismiss = { showInfo = false }, showMessage = showMessage)
 }
 
-/** Enlace al código del proyecto. Vacío hasta que esté publicado en GitHub. */
-private const val PROJECT_URL = ""
+/** Código del proyecto en GitHub. */
+private const val PROJECT_URL = "https://github.com/escuderovictor/inr-tracker"
 private const val AUTHOR_NAME = "Víctor Escudero Galán"
 private const val AUTHOR_GITHUB = "https://github.com/escuderovictor"
 private const val AUTHOR_LINKEDIN = "https://www.linkedin.com/in/v%C3%ADctor-escudero-gal%C3%A1n-a0331015b/"
@@ -257,11 +257,7 @@ private fun AboutDialog(onDismiss: () -> Unit, showMessage: (String) -> Unit) {
                 // Proyecto
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text("Proyecto", style = type.labelMedium, color = colors.onSurfaceVariant)
-                    if (PROJECT_URL.isNotBlank()) {
-                        InfoLink(Icons.Default.Code, "Código en GitHub", "Ver el proyecto") { open(PROJECT_URL) }
-                    } else {
-                        InfoLink(Icons.Default.Code, "Código en GitHub", "Próximamente", enabled = false) {}
-                    }
+                    InfoLink(Icons.Default.Code, "Código en GitHub", "github.com/escuderovictor/inr-tracker") { open(PROJECT_URL) }
                 }
 
                 // Autor
